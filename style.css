@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  background: #080808;
+  color: #f2f0e8;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: #ff2638;
+  font-size: clamp(28px, 6vw, 60px);
+  margin: 25px 10px 5px;
+  letter-spacing: -2px;
+}
+
+p {
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+#canvas-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+canvas {
+  max-width: 95vw;
+  height: auto !important;
+  border: 2px solid #ff2638;
+}
+
+button {
+  background: #ff2638;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  margin: 10px 0 30px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
